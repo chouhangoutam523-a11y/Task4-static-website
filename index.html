@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Weather & Todo App</title>
+
+    <meta name="description"
+        content="Weather App and Todo List using HTML CSS JavaScript">
+
+    <meta name="keywords"
+        content="Weather, Todo, JavaScript">
+
+    <meta name="author"
+        content="Goutam Chouhan">
+
+    <link rel="icon" href="image/favicon.png">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>🌤 Weather App</h1>
+
+        <input
+            type="text"
+            id="city"
+            placeholder="Enter City"
+            aria-label="City Name">
+
+        <button onclick="getWeather()">
+            Search
+        </button>
+
+        <div id="weatherResult"></div>
+
+        <hr>
+
+        <h1>📝 Todo List</h1>
+
+        <input
+            type="text"
+            id="taskInput"
+            placeholder="Enter Task"
+            aria-label="Task Input">
+
+        <button onclick="addTask()">
+            Add Task
+        </button>
+
+        <ul id="taskList"></ul>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
